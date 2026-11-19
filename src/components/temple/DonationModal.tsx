@@ -165,11 +165,10 @@ export function DonationModal() {
                     setSelectedAmount(amt);
                     setCustomAmount("");
                   }}
-                  className={`rounded-xl py-1.5 px-1 text-xs font-bold transition-all duration-200 active:scale-95 cursor-pointer ${
-                    isSelected
-                      ? "bg-gradient-to-r from-saffron to-amber-600 text-white ring-2 ring-gold shadow-md font-black scale-102"
-                      : "bg-white/10 text-white/90 hover:bg-white/20 border border-gold/30"
-                  }`}
+                  className={`rounded-xl py-1.5 px-1 text-xs font-bold transition-all duration-200 active:scale-95 cursor-pointer ${isSelected
+                    ? "bg-gradient-to-r from-saffron to-amber-600 text-white ring-2 ring-gold shadow-md font-black scale-102"
+                    : "bg-white/10 text-white/90 hover:bg-white/20 border border-gold/30"
+                    }`}
                 >
                   ₹{parseInt(amt).toLocaleString("en-IN")}
                 </button>

@@ -103,18 +103,82 @@ export function About() {
 }
 
 export function History() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   return (
-    <section id="history" className="bg-secondary py-5 md:py-6 scroll-mt-24 sm:scroll-mt-28">
+    <section id="history" className="bg-secondary py-6 md:py-9 scroll-mt-24 sm:scroll-mt-28">
       <div className="mx-auto max-w-7xl xl:max-w-[1360px] 2xl:max-w-[1520px] px-4 sm:px-6 md:px-8 lg:px-10">
-        <SectionTitle className="mb-3 sm:mb-4">{t.historyTitle}</SectionTitle>
-        <div className="grid gap-3 sm:gap-4 md:gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
-          {t.history.map((h) => (
-            <div key={h.year} className="temple-border rounded-xl bg-card p-3.5 sm:p-4 text-center shadow-temple">
-              <p className="font-display text-base sm:text-lg font-bold text-primary">{h.year}</p>
-              <p className="mt-1.5 text-xs sm:text-sm text-muted-foreground leading-relaxed text-left sm:text-justify">{h.text}</p>
+        <SectionTitle className="mb-2 sm:mb-3">{t.historyTitle}</SectionTitle>
+        <p className="text-center font-serif text-xs sm:text-sm md:text-base text-primary/90 max-w-3xl mx-auto mb-6 sm:mb-8 font-medium">
+          {t.historySubtitle}
+        </p>
+
+        {/* Sacred Narrative Parchment Card */}
+        <div className="relative overflow-hidden rounded-2xl border-2 border-gold/70 bg-card p-5 sm:p-7 md:p-9 shadow-temple">
+          {/* Subtle ॐ Watermark */}
+          <span className="pointer-events-none absolute -bottom-10 -right-6 font-display text-9xl text-gold/5 select-none">
+            ॐ
+          </span>
+
+          {/* Devotional Invocation Badge */}
+          <div className="mb-5 sm:mb-6 flex flex-wrap items-center justify-center gap-2 text-center">
+            <span className="inline-flex items-center gap-2 rounded-full border border-gold/60 bg-gold/10 px-4 py-1.5 text-xs sm:text-sm font-bold text-primary shadow-xs">
+              <Sparkles className="h-3.5 w-3.5 text-gold animate-pulse" />
+              <span>{lang === "te" ? "|| ॐ శ్రీ వారాహ్యై నమః ||" : "|| Om Sri Varahyai Namaha ||"}</span>
+              <Sparkles className="h-3.5 w-3.5 text-gold animate-pulse" />
+            </span>
+          </div>
+
+          {/* Full Narrative Paragraphs */}
+          <div className="space-y-4 sm:space-y-4.5 text-sm sm:text-base md:text-[16.5px] font-serif leading-relaxed text-foreground/90 text-left sm:text-justify">
+            {t.historyParagraphs.map((para, idx) => (
+              <p key={idx} className="relative pl-3 sm:pl-4 border-l-2 border-gold/50 hover:border-primary transition-colors">
+                {para}
+              </p>
+            ))}
+          </div>
+
+          {/* Thematic Pillars of Mother Varahi */}
+          <div className="mt-7 sm:mt-9 pt-6 sm:pt-8 border-t border-border/70">
+            <h3 className="text-center font-display text-base sm:text-lg md:text-xl font-bold text-primary mb-4 sm:mb-5">
+              {lang === "te" ? "శ్రీ వారాహి అమ్మవారి దివ్య లక్షణాలు & వైభవం" : "Sacred Manifestations & Spiritual Significance"}
+            </h3>
+            <div className="grid gap-3 sm:gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+              {t.historyHighlights.map((hl, i) => (
+                <div
+                  key={i}
+                  className="rounded-xl border border-gold/40 bg-background/60 p-4 text-center shadow-xs transition-all duration-300 hover:-translate-y-1 hover:shadow-md hover:border-gold"
+                >
+                  <span className="mx-auto mb-2.5 grid h-9 w-9 place-items-center rounded-full bg-saffron text-white shadow-xs">
+                    <Sparkles className="h-4.5 w-4.5" />
+                  </span>
+                  <p className="font-display text-sm sm:text-[15px] font-bold text-primary">{hl.title}</p>
+                  <p className="mt-1.5 text-xs sm:text-[13px] text-muted-foreground leading-relaxed text-left sm:text-justify">{hl.desc}</p>
+                </div>
+              ))}
             </div>
-          ))}
+          </div>
+        </div>
+
+        {/* Pisini Temple Milestones & Sthala Mahatyam */}
+        <div className="mt-7 sm:mt-9">
+          <div className="text-center mb-4 sm:mb-5">
+            <h3 className="font-display text-lg sm:text-xl font-bold text-primary">
+              {t.templeMilestonesTitle}
+            </h3>
+            <div className="mx-auto mt-1 flex items-center justify-center gap-2">
+              <span className="h-px bg-gold/70 w-10" />
+              <span className="rotate-45 bg-primary h-1.5 w-1.5" />
+              <span className="h-px bg-gold/70 w-10" />
+            </div>
+          </div>
+          <div className="grid gap-3 sm:gap-4 md:gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+            {t.history.map((h) => (
+              <div key={h.year} className="temple-border rounded-xl bg-card p-3.5 sm:p-4 text-center shadow-temple transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md">
+                <p className="font-display text-base sm:text-lg font-bold text-primary">{h.year}</p>
+                <p className="mt-1.5 text-xs sm:text-sm text-muted-foreground leading-relaxed text-left sm:text-justify">{h.text}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>

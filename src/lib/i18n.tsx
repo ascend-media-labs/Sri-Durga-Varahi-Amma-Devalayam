@@ -36,7 +36,35 @@ const dict = {
     aboutText:
       "Sri Durga Varahi Devi is revered as the supreme warrior manifestation of Goddess Lalitha and the shakti of Lord Varaha, belonging to the sacred Sapta Matrikas. At Sri Durga Varahi Amma Devalayam in Pisini (Ranasthalam Mandal, Srikakulam District), Mother Varahi protects her devotees from all negative forces, fear and obstacles, bestowing victory, courage and prosperity. Worship at night (Ratri Puja) and Panchami tithi are particularly auspicious.",
     aboutPoints: ["Protector from negative energies and fear", "Bestower of victory, courage and prosperity", "Supreme commander of Goddess Lalitha's divine forces"],
-    historyTitle: "Temple History",
+    historyTitle: "The History of Sri Varahi Ammavaru",
+    historySubtitle: "Divine Manifestation of Goddess Varahi – Sapta Matrika, Supreme Protector & Bestower of Courage",
+    historyParagraphs: [
+      "Sri Varahi Ammavaru is one of the Sapta Matrikas (Seven Divine Mothers) and is worshipped as the powerful divine energy of Lord Vishnu’s Varaha avatar. She is depicted with a boar’s face, a powerful form, and divine weapons in her hands, symbolizing strength, protection, and the destruction of evil.",
+      "According to Hindu traditions, when evil forces grew stronger and threatened dharma, divine powers manifested to protect the gods and restore righteousness. Among these divine manifestations was Varahi Ammavaru, who is worshipped as a fierce warrior goddess and protector of dharma. She is believed to destroy negative forces, defeat evil, and protect her devotees from danger.",
+      "Varahi Ammavaru holds a special place in Shakta traditions and ancient spiritual practices. She is worshipped for protection, courage, victory over enemies, spiritual strength, and inner confidence. Her worship is especially associated with secret spiritual rituals, night worship, and powerful forms of Devi upasana.",
+      "Although her appearance is fierce and intimidating, devotees believe that Varahi Ammavaru is a compassionate mother who protects those who surrender to her. Her fierce form represents her power to destroy evil, while her divine nature represents motherly love, protection, and grace.",
+      "For centuries, Sri Varahi Ammavaru has been worshipped in various parts of India. Even today, devotees pray to her for protection, strength, peace, courage, and blessings in their lives.",
+      "Sri Varahi Ammavaru represents divine power, courage, protection, and the victory of dharma over evil. Her worship continues to hold a sacred place in Hindu spirituality, and her devotees believe that her blessings guide and protect them through difficult times.",
+    ],
+    historyHighlights: [
+      {
+        title: "Sapta Matrika & Divine Energy",
+        desc: "Worshipped as the supreme divine energy of Lord Vishnu's Varaha avatar, bearing weapons that destroy all negative forces.",
+      },
+      {
+        title: "Protector of Dharma",
+        desc: "Fierce warrior goddess who manifests whenever righteousness is threatened, protecting devotees from danger.",
+      },
+      {
+        title: "Shakta Upasana & Night Worship",
+        desc: "Revered in ancient spiritual practices, night worship, and esoteric Devi upasana for courage and victory over enemies.",
+      },
+      {
+        title: "Compassionate Divine Mother",
+        desc: "Fierce against evil, yet an embodiment of boundless motherly love, solace, and grace for all who surrender to her.",
+      },
+    ],
+    templeMilestonesTitle: "Pisini Temple Sthala Mahatyam & Milestones",
     history: [
       { year: "Sthala Mahatyam", text: "The divine presence and sankalpam of Sri Durga Varahi Devi sanctifying the sacred soil of Pisini Village." },
       { year: "Pratishta", text: "Sacred consecration of Sri Durga Varahi Ammavaru with traditional Vedic and Agama rituals." },
@@ -188,7 +216,35 @@ const dict = {
     aboutText:
       "శ్రీ దుర్గా వారాహి దేవి సప్త మాతృకలలో ప్రముఖ శక్తి స్వరూపిణి, వరాహ స్వామి శక్తి మరియు శ్రీ లలితా పరమేశ్వరి సైన్యాధిపతి. శ్రీకాకుళం జిల్లా రణస్థలం మండలం పిసిని గ్రామంలో వెలసిన శ్రీ దుర్గా వారాహి అమ్మవారి దేవాలయంలో అమ్మవారు భక్తుల సమస్త భయాలు, కష్టాలు, గ్రహదోషాలను తొలగించి విజయాన్ని, ధైర్యాన్ని, సకల ఐశ్వర్యాలను ప్రసాదిస్తుంది. రాత్రి పూజ మరియు పంచమి తిథి పూజలు అత్యంత విశేష ఫలప్రదం.",
     aboutPoints: ["సమస్త దుష్ట శక్తులు, భయాల నుండి రక్షణ", "విజయం, ధైర్యం మరియు ఐశ్వర్య ప్రదాత", "శ్రీ లలితా మహా త్రిపురసుందరి దివ్య సేనాధిపతి"],
-    historyTitle: "ఆలయ చరిత్ర & స్థల పురాణం",
+    historyTitle: "శ్రీ వారాహి అమ్మవారి పవిత్ర చరిత్ర",
+    historySubtitle: "సప్తమాతృకల శక్తి స్వరూపిణి, ధర్మ రక్షకురాలు, సమస్త దుష్ట సంహారిణి శ్రీ వారాహి అమ్మవారి వైభవం",
+    historyParagraphs: [
+      "శ్రీ వారాహి అమ్మవారు సప్త మాతృకలలో (ఏడుగురు దివ్య మాతృమూర్తులు) ఒకరు. శ్రీమహావిష్ణువు యొక్క వరాహ అవతారపు అత్యంత శక్తివంతమైన దివ్య శక్తిగా అమ్మవారు పూజలందుకుంటున్నారు. వరాహ ముఖం, తేజోవంతమైన దివ్య రూపం మరియు చేతులలో దివ్య ఆయుధాలను ధరించిన రూపంలో అమ్మవారు దర్శనమిస్తారు. ఇది అపారమైన శక్తికి, రక్షణకు మరియు దుష్ట శక్తుల సంహారానికి ప్రతీకగా నిలుస్తుంది.",
+      "హిందూ ధర్మ సంప్రదాయాల ప్రకారం, లోకంలో దుష్ట శక్తులు పెరిగి ధర్మానికి ముప్పు వాటిల్లినప్పుడు, దేవతలను రక్షించి ధర్మాన్ని పునఃప్రతిష్ఠించడానికి దివ్య శక్తులు ఆవిర్భవించాయి. ఆ దివ్య శక్తులలో అత్యంత శక్తివంతమైనది శ్రీ వారాహి అమ్మవారు. అమ్మవారు ధర్మ రక్షకురాలైన వీర దేవతగా పూజలందుకుంటున్నారు. సమస్త ప్రతికూల శక్తులను, చెడును సంహరించి, తనను శరణువేడిన భక్తులను సకల ఆపదల నుండి అమ్మవారు కాపాడుతుంది.",
+      "శాక్త సంప్రదాయంలో మరియు ప్రాచీన ఆధ్యాత్మిక సాధనలలో శ్రీ వారాహి అమ్మవారికి విశిష్టమైన స్థానం ఉంది. సకల రక్షణ, అచంచలమైన ధైర్యం, శత్రువులపై విజయం, ఆధ్యాత్మిక బలం మరియు ఆత్మవిశ్వాసం కోసం భక్తులు అమ్మవారిని ఆరాధిస్తారు. ప్రత్యేకించి రహస్య ఆధ్యాత్మిక సాధనలు, రాత్రి పూజలు మరియు విశేష దేవి ఉపాసనలలో వారాహి అమ్మవారి ఆరాధనకు అత్యంత ప్రాధాన్యత ఉంది.",
+      "అమ్మవారి రూపం ఉగ్రంగా మరియు గంభీరంగా కనిపించినప్పటికీ, తనను శరణు కోరిన భక్తుల పట్ల వారాహి అమ్మవారు అపారమైన కరుణామయి, వాత్సల్యమూర్తి అయిన జగన్మాత అని భక్తులు విశ్వసిస్తారు. అమ్మవారి ఉగ్ర రూపం దుష్ట సంహార శక్తికి నిదర్శనమైతే, ఆమె దివ్య స్వరూపం మాతృప్రేమకు, రక్షణకు మరియు దైవిక అనుగ్రహానికి ప్రతీకగా నిలుస్తుంది.",
+      "శతాబ్దాలుగా భారతదేశంలోని అనేక పుణ్యక్షేత్రాలలో శ్రీ వారాహి అమ్మవారిని భక్తిశ్రద్ధలతో పూజిస్తున్నారు. నేటికీ భక్తులు తమ జీవితాలలో సంపూర్ణ రక్షణ, మనశ్శాంతి, ఆత్మస్థైర్యం, బలం మరియు అమ్మవారి దివ్య ఆశీస్సుల కోసం నిత్యం ప్రార్థిస్తున్నారు.",
+      "శ్రీ వారాహి అమ్మవారు దివ్య శక్తికి, ధైర్యానికి, రక్షణకు మరియు చెడుపై ధర్మం సాధించే విజయానికి ప్రతీక. హిందూ ఆధ్యాత్మికతలో అమ్మవారి ఆరాధన ఎంతో పవిత్రమైన స్థానాన్ని కలిగి ఉంది. కష్ట సమయాలలో అమ్మవారి దివ్య ఆశీస్సులు తమను ముందుండి నడిపించి, కాపాడతాయని భక్తులు ప్రగాఢంగా విశ్వసిస్తారు.",
+    ],
+    historyHighlights: [
+      {
+        title: "సప్త మాతృక & దివ్య శక్తి",
+        desc: "శ్రీమహావిష్ణువు వరాహ రూప శక్తి స్వరూపిణిగా, దుష్ట శక్తుల సంహారానికి దివ్య ఆయుధాలు ధరించిన మాతృమూర్తి.",
+      },
+      {
+        title: "ధర్మ రక్షణ & అభయ ప్రదాత",
+        desc: "ప్రతికూల శక్తులను పటాపంచలు చేసి, ధర్మాన్ని నిలబెట్టి, భక్తులకు అచంచలమైన రక్షణను ప్రసాదించే వీర దేవత.",
+      },
+      {
+        title: "శాక్త ఉపాసన & రాత్రి పూజ",
+        desc: "ప్రాచీన శాక్త సంప్రదాయంలో, విశేష రాత్రి పూజలు మరియు అంతరంగిక ఆత్మవిశ్వాసాన్ని మేల్కొలిపే దివ్య ఆరాధన.",
+      },
+      {
+        title: "కరుణామయి & మాతృ ప్రేమ",
+        desc: "చెడుపై ఉగ్రరూపమైనప్పటికీ, శరణాగతులైన భక్తులను కంటికి రెప్పలా కాపాడే పరమ దయామయి, కరుణామయి.",
+      },
+    ],
+    templeMilestonesTitle: "పిసిని క్షేత్ర స్థల పురాణం & విశేషాలు",
     history: [
       { year: "స్థల మహత్యం", text: "పిసిని పవిత్ర భూమిలో శ్రీ దుర్గా వారాహి అమ్మవారి దివ్య సాన్నిధ్యం మరియు భక్తుల సంకల్పం." },
       { year: "ప్రతిష్ఠాపన", text: "వైదిక, ఆగమ శాస్త్రోక్త విధివిధానాలతో శ్రీ దుర్గా వారాహి అమ్మవారి దివ్య విగ్రహ ప్రతిష్ఠ." },
