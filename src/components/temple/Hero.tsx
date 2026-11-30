@@ -6,8 +6,12 @@ import varahiMain from "@/assets/hero-varahi-main.jpg";
 import goddess from "@/assets/hero-varahi-green.jpg";
 import temple from "@/assets/hero-temple.jpg";
 import aarti from "@/assets/hero-aarti.jpg";
+import complex from "@/assets/hero-complex.jpg";
+import durgamma from "@/assets/hero-durgamma.jpg";
+import kshetram from "@/assets/hero-kshetram.jpg";
+import mandapam from "@/assets/hero-mandapam.jpg";
 
-const images = [varahiMain, goddess, temple, aarti];
+const images = [varahiMain, goddess, temple, aarti, complex, durgamma, kshetram, mandapam];
 
 export function Hero() {
   const { t, lang } = useLang();
@@ -66,7 +70,7 @@ export function Hero() {
         />
       ))}
       <div className="absolute inset-0 bg-gradient-to-t from-maroon/95 via-maroon/30 to-maroon/10" />
-      <div key={i} className="relative z-10 mx-auto flex h-full w-full max-w-6xl 2xl:max-w-7xl flex-col items-center justify-end pb-8 sm:pb-10 md:pb-12 lg:pb-14 xl:pb-16 px-3.5 sm:px-6 text-center text-primary-foreground">
+      <div key={i} className="relative z-10 mx-auto flex h-full w-full max-w-6xl 2xl:max-w-7xl flex-col items-center justify-end pb-12 sm:pb-16 md:pb-20 lg:pb-24 xl:pb-28 px-3.5 sm:px-6 text-center text-primary-foreground">
         <p className="fade-up text-xs sm:text-sm md:text-base lg:text-lg tracking-wider text-gold font-medium">ॐ श्री वाराह्यै नमः</p>
         <h1 className="fade-up mt-1.5 sm:mt-2.5 md:mt-3 font-display text-xl sm:text-2xl md:text-4xl lg:text-5xl xl:text-6xl font-bold drop-shadow-lg leading-tight px-1">
           {t.slides[i]?.title}
