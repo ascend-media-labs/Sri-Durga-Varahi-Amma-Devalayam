@@ -160,13 +160,6 @@
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
-    text-align: justify;
-    text-justify: inter-word;
-  }
-
-  p {
-    text-align: justify;
-    text-justify: inter-word;
   }
 }
 
@@ -190,10 +183,12 @@ section[id], div[id] {
 @utility text-justify {
   text-align: justify;
   text-justify: inter-word;
+  text-align-last: left;
 }
 .text-justify {
   text-align: justify !important;
   text-justify: inter-word !important;
+  text-align-last: left !important;
 }
 @utility shadow-temple { box-shadow: var(--shadow-temple); }
 @utility temple-border {

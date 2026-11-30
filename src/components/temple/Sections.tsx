@@ -523,9 +523,9 @@ export function Pujas() {
                     <p className="mt-0.5 text-xs sm:text-sm font-bold text-foreground">{ev.organizer}</p>
                     <p className="text-xs text-primary font-semibold mt-0.5 flex flex-wrap items-center gap-1">
                       <span>సెల్ / Phone:</span>
-                      <a href={`tel:${TEMPLE_CONFIG.WHATSAPP_NUMBER}`} className="hover:underline font-bold">{TEMPLE_CONFIG.PHONE_PRIMARY}</a>
+                      <a href={`tel:${TEMPLE_CONFIG.WHATSAPP_NUMBER}`} className="hover:underline font-bold whitespace-nowrap">{TEMPLE_CONFIG.PHONE_PRIMARY}</a>
                       <span className="text-muted-foreground">,</span>
-                      <a href={`tel:${TEMPLE_CONFIG.PHONE_SECONDARY.replace(/[^0-9]/g, "").slice(-10)}`} className="hover:underline font-bold">{TEMPLE_CONFIG.PHONE_SECONDARY}</a>
+                      <a href={`tel:${TEMPLE_CONFIG.PHONE_SECONDARY.replace(/[^0-9]/g, "").slice(-10)}`} className="hover:underline font-bold whitespace-nowrap">{TEMPLE_CONFIG.PHONE_SECONDARY}</a>
                     </p>
                   </div>
                 </div>
@@ -534,18 +534,18 @@ export function Pujas() {
                 <div className="pt-1 flex flex-wrap gap-2">
                   <a
                     href={`tel:${TEMPLE_CONFIG.WHATSAPP_NUMBER}`}
-                    className="flex-1 min-w-[110px] inline-flex items-center justify-center gap-1.5 rounded-full bg-primary py-1.5 px-3 text-center text-xs font-semibold text-primary-foreground transition hover:opacity-95 shadow-xs"
+                    className="flex-1 min-w-[110px] inline-flex items-center justify-center gap-1.5 rounded-full bg-primary py-1.5 px-3 text-center text-xs font-semibold text-primary-foreground transition hover:opacity-95 shadow-xs whitespace-nowrap"
                     title={`Call ${TEMPLE_CONFIG.PHONE_PRIMARY}`}
                   >
-                    <Phone className="h-3.5 w-3.5" />
+                    <Phone className="h-3.5 w-3.5 shrink-0" />
                     <span>89194 18447</span>
                   </a>
                   <a
                     href={`tel:${TEMPLE_CONFIG.PHONE_SECONDARY.replace(/[^0-9]/g, "").slice(-10)}`}
-                    className="flex-1 min-w-[110px] inline-flex items-center justify-center gap-1.5 rounded-full bg-primary py-1.5 px-3 text-center text-xs font-semibold text-primary-foreground transition hover:opacity-95 shadow-xs"
+                    className="flex-1 min-w-[110px] inline-flex items-center justify-center gap-1.5 rounded-full bg-primary py-1.5 px-3 text-center text-xs font-semibold text-primary-foreground transition hover:opacity-95 shadow-xs whitespace-nowrap"
                     title={`Call ${TEMPLE_CONFIG.PHONE_SECONDARY}`}
                   >
-                    <Phone className="h-3.5 w-3.5" />
+                    <Phone className="h-3.5 w-3.5 shrink-0" />
                     <span>96427 49187</span>
                   </a>
                   <a
@@ -840,14 +840,14 @@ export function Contact() {
                   <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-secondary text-primary border border-gold/30 shadow-xs">
                     <Phone className="h-4.5 w-4.5 text-primary" />
                   </span>
-                  <div className="text-xs sm:text-sm">
+                  <div className="text-xs sm:text-sm min-w-0">
                     <p className="text-muted-foreground">{c.queriesText}</p>
                     <p className="mt-1 font-bold text-foreground tracking-wide flex flex-wrap items-center gap-1.5">
-                      <a href={`tel:${TEMPLE_CONFIG.WHATSAPP_NUMBER}`} className="hover:text-primary transition-colors underline decoration-gold/50 underline-offset-2">
+                      <a href={`tel:${TEMPLE_CONFIG.WHATSAPP_NUMBER}`} className="hover:text-primary transition-colors underline decoration-gold/50 underline-offset-2 whitespace-nowrap">
                         {TEMPLE_CONFIG.PHONE_PRIMARY}
                       </a>
                       <span className="text-muted-foreground font-normal">/</span>
-                      <a href={`tel:${TEMPLE_CONFIG.PHONE_SECONDARY.replace(/[^0-9]/g, "").slice(-10)}`} className="hover:text-primary transition-colors underline decoration-gold/50 underline-offset-2">
+                      <a href={`tel:${TEMPLE_CONFIG.PHONE_SECONDARY.replace(/[^0-9]/g, "").slice(-10)}`} className="hover:text-primary transition-colors underline decoration-gold/50 underline-offset-2 whitespace-nowrap">
                         {TEMPLE_CONFIG.PHONE_SECONDARY}
                       </a>
                     </p>
@@ -859,19 +859,28 @@ export function Contact() {
                   <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-emerald-500/10 text-emerald-600 border border-emerald-500/30 shadow-xs">
                     <WhatsAppIcon className="h-4.5 w-4.5" />
                   </span>
-                  <div className="text-xs sm:text-sm pt-0.5">
+                  <div className="text-xs sm:text-sm pt-0.5 min-w-0">
                     <p className="text-muted-foreground">{lang === "te" ? "వాట్సాప్ ద్వారా సంప్రదించండి" : "WhatsApp Inquiry / Support"}</p>
-                    <a
-                      href={`https://wa.me/91${TEMPLE_CONFIG.WHATSAPP_NUMBER}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="mt-1 inline-flex items-center gap-2 font-bold text-emerald-700 dark:text-emerald-400 hover:underline"
-                    >
-                      <span className="underline decoration-emerald-500/50 underline-offset-2">{TEMPLE_CONFIG.PHONE_PRIMARY}</span>
-                      <span className="text-[10.5px] bg-[#25D366] text-white px-2.5 py-0.5 rounded-full font-bold shadow-2xs hover:brightness-110 flex items-center gap-1">
-                        Chat on WhatsApp
-                      </span>
-                    </a>
+                    <div className="mt-1.5 flex flex-wrap items-center gap-2 sm:gap-2.5">
+                      <a
+                        href={`https://wa.me/91${TEMPLE_CONFIG.WHATSAPP_NUMBER}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-bold text-emerald-700 dark:text-emerald-400 hover:text-emerald-800 transition-colors underline decoration-emerald-500/50 underline-offset-2 whitespace-nowrap"
+                      >
+                        {TEMPLE_CONFIG.PHONE_PRIMARY}
+                      </a>
+                      <a
+                        href={`https://wa.me/91${TEMPLE_CONFIG.WHATSAPP_NUMBER}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 whitespace-nowrap text-[11px] sm:text-xs bg-[#25D366] hover:bg-[#20bd5a] text-white px-2.5 py-1 rounded-full font-semibold shadow-2xs hover:brightness-105 active:scale-95 transition-all shrink-0 cursor-pointer"
+                        title={lang === "te" ? "వాట్సాప్‌లో చాట్ చేయండి" : "Chat on WhatsApp"}
+                      >
+                        <WhatsAppIcon className="h-3.5 w-3.5 fill-current" />
+                        <span>Chat on WhatsApp</span>
+                      </a>
+                    </div>
                   </div>
                 </div>
 

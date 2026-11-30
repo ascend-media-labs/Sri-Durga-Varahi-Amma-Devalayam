@@ -180,11 +180,11 @@ export function Footer() {
               <div className="flex items-start gap-2.5">
                 <Phone className="h-4 w-4 shrink-0 text-gold mt-0.5" />
                 <div className="flex flex-wrap items-center gap-1.5 font-bold">
-                  <a href={`tel:${TEMPLE_CONFIG.WHATSAPP_NUMBER}`} className="hover:text-gold transition-colors underline decoration-gold/50 underline-offset-2">
+                  <a href={`tel:${TEMPLE_CONFIG.WHATSAPP_NUMBER}`} className="hover:text-gold transition-colors underline decoration-gold/50 underline-offset-2 whitespace-nowrap">
                     {TEMPLE_CONFIG.PHONE_PRIMARY}
                   </a>
                   <span className="text-gold/60 font-normal">/</span>
-                  <a href={`tel:${TEMPLE_CONFIG.PHONE_SECONDARY.replace(/[^0-9]/g, "").slice(-10)}`} className="hover:text-gold transition-colors underline decoration-gold/50 underline-offset-2">
+                  <a href={`tel:${TEMPLE_CONFIG.PHONE_SECONDARY.replace(/[^0-9]/g, "").slice(-10)}`} className="hover:text-gold transition-colors underline decoration-gold/50 underline-offset-2 whitespace-nowrap">
                     {TEMPLE_CONFIG.PHONE_SECONDARY}
                   </a>
                 </div>
@@ -197,11 +197,11 @@ export function Footer() {
                   href={`https://wa.me/91${TEMPLE_CONFIG.WHATSAPP_NUMBER}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-gold transition-colors font-bold flex items-center gap-1.5"
+                  className="hover:text-gold transition-colors font-bold flex flex-wrap items-center gap-1.5"
                   title={`WhatsApp: ${TEMPLE_CONFIG.PHONE_PRIMARY}`}
                 >
-                  <span className="text-[#25D366]">WhatsApp:</span>
-                  <span className="text-white underline decoration-[#25D366] underline-offset-2">{TEMPLE_CONFIG.PHONE_PRIMARY}</span>
+                  <span className="text-[#25D366] whitespace-nowrap">WhatsApp:</span>
+                  <span className="text-white underline decoration-[#25D366] underline-offset-2 whitespace-nowrap">{TEMPLE_CONFIG.PHONE_PRIMARY}</span>
                 </a>
               </div>
             </div>
