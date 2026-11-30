@@ -66,13 +66,13 @@ export function Hero() {
         />
       ))}
       <div className="absolute inset-0 bg-gradient-to-t from-maroon/95 via-maroon/30 to-maroon/10" />
-      <div key={i} className="relative z-10 mx-auto flex h-full max-w-5xl flex-col items-center justify-end pb-8 sm:pb-10 md:pb-12 lg:pb-14 xl:pb-16 px-3.5 sm:px-6 text-center text-primary-foreground">
+      <div key={i} className="relative z-10 mx-auto flex h-full w-full max-w-6xl 2xl:max-w-7xl flex-col items-center justify-end pb-8 sm:pb-10 md:pb-12 lg:pb-14 xl:pb-16 px-3.5 sm:px-6 text-center text-primary-foreground">
         <p className="fade-up text-xs sm:text-sm md:text-base lg:text-lg tracking-wider text-gold font-medium">ॐ श्री वाराह्यै नमः</p>
         <h1 className="fade-up mt-1.5 sm:mt-2.5 md:mt-3 font-display text-xl sm:text-2xl md:text-4xl lg:text-5xl xl:text-6xl font-bold drop-shadow-lg leading-tight px-1">
           {t.slides[i]?.title}
         </h1>
         <div className="fade-up my-2 sm:my-3.5 md:my-4 h-px w-20 sm:w-32 md:w-40 bg-gold" />
-        <p className="fade-up font-serif text-xs sm:text-base md:text-lg lg:text-xl xl:text-2xl italic max-w-3xl leading-relaxed px-2">
+        <p className="fade-up font-serif text-xs sm:text-base md:text-lg lg:text-xl xl:text-2xl italic max-w-4xl 2xl:max-w-5xl leading-relaxed px-2">
           {t.slides[i]?.tag}
         </p>
         <div className="fade-up mt-4 sm:mt-6 md:mt-7 flex flex-wrap justify-center items-center gap-2.5 sm:gap-3.5 w-full max-w-md sm:max-w-none">

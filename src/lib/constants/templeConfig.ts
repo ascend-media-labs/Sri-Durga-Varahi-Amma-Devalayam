@@ -20,6 +20,7 @@ export interface TempleSecurityConfig {
   readonly PHONE_SECONDARY: string;
   readonly TEMPLE_EMAIL: string;
   readonly INSTAGRAM_URL: string;
+  readonly INSTAGRAM_VIDEOS_URL: string;
   readonly FACEBOOK_URL: string;
   readonly IS_LOCKED: boolean;
   readonly SECURITY_LEVEL: string;
@@ -52,6 +53,7 @@ const rawConfig: TempleSecurityConfig = {
 
   // Official Social Media Channels (LOCKED)
   INSTAGRAM_URL: "https://www.instagram.com/sridurgavarahiammapisini/?hl=en",
+  INSTAGRAM_VIDEOS_URL: "https://www.instagram.com/sridurgavaarahiammavariaalayam?hvrq=aGduZ2Zha2hocWF5",
   FACEBOOK_URL: "https://www.facebook.com/profile.php?id=61596476287591",
 
   // Security Flags

@@ -1,6 +1,6 @@
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
 
-export type NavSection = "home" | "history" | "puja" | "gallery" | "prasadam" | "info" | "contact";
+export type NavSection = "home" | "about" | "history" | "puja" | "gallery" | "prasadam" | "info" | "contact";
 
 interface NavContextType {
   activeTab: NavSection;
@@ -11,7 +11,7 @@ interface NavContextType {
   openDonation: (amount?: string) => void;
 }
 
-const VALID_TABS: NavSection[] = ["home", "history", "puja", "gallery", "prasadam", "info", "contact"];
+const VALID_TABS: NavSection[] = ["home", "about", "history", "puja", "gallery", "prasadam", "info", "contact"];
 
 const NavContext = createContext<NavContextType>({
   activeTab: "home",
@@ -116,7 +116,7 @@ export function NavProvider({ children }: { children: ReactNode }) {
           }
 
           // Check sections in top-to-bottom reading order
-          const orderedSections: NavSection[] = ["history", "puja", "gallery", "prasadam", "info", "contact"];
+          const orderedSections: NavSection[] = ["about", "history", "puja", "gallery", "prasadam", "info", "contact"];
           const navEl = document.querySelector("header");
           const triggerLine = (navEl ? navEl.offsetHeight : 72) + 60; // Just below sticky header
 

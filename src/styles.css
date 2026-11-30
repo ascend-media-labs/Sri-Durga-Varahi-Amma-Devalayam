@@ -187,7 +187,14 @@ section[id], div[id] {
 }
 
 @utility bg-saffron { background-image: var(--gradient-saffron); }
-@utility text-justify { text-align: justify; text-justify: inter-word; }
+@utility text-justify {
+  text-align: justify;
+  text-justify: inter-word;
+}
+.text-justify {
+  text-align: justify !important;
+  text-justify: inter-word !important;
+}
 @utility shadow-temple { box-shadow: var(--shadow-temple); }
 @utility temple-border {
   border-top: 3px double var(--gold);

@@ -30,14 +30,14 @@ function Page() {
   }, []);
 
   return (
-    <div lang={lang} className="min-h-screen bg-background flex flex-col justify-between">
-      <div>
+    <div lang={lang} className="min-h-screen bg-background flex flex-col justify-between w-full overflow-x-clip">
+      <div className="w-full">
         <Navbar />
-        <main className="transition-all duration-300">
-          <div id="home" className="scroll-mt-24 sm:scroll-mt-28">
+        <main className="transition-all duration-300 w-full">
+          <div id="home" className="scroll-mt-24 sm:scroll-mt-28 w-full">
             <Hero />
-            <About />
           </div>
+          <About />
           <History />
           <Pujas />
           <Gallery />

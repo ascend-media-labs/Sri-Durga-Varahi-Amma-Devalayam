@@ -20,7 +20,7 @@ export function WhatsAppIcon({ className = "h-5 w-5" }: { className?: string }) 
   );
 }
 
-function InstagramIcon({ className = "h-5 w-5" }: { className?: string }) {
+export function InstagramIcon({ className = "h-5 w-5" }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
       <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
@@ -57,7 +57,7 @@ export function Footer() {
 
       {/* Sacred Mantra & Blessing Strip */}
       <div className="border-b border-gold/25 bg-black/25 py-2 px-4 text-center">
-        <div className="mx-auto flex max-w-7xl items-center justify-center gap-2 sm:gap-3 text-xs sm:text-sm text-gold font-serif font-semibold tracking-wider">
+        <div className="mx-auto flex w-full max-w-[1920px] items-center justify-center gap-2 sm:gap-3 text-xs sm:text-sm text-gold font-serif font-semibold tracking-wider px-3.5 sm:px-5">
           <span className="text-gold/80">✦</span>
           <span>
             {lang === "te"
@@ -69,7 +69,7 @@ export function Footer() {
       </div>
 
       {/* Main Footer Content Grid */}
-      <div className="mx-auto max-w-7xl xl:max-w-[1360px] 2xl:max-w-[1520px] px-4 sm:px-6 md:px-8 lg:px-10 py-9 sm:py-11">
+      <div className="mx-auto w-full max-w-[1920px] px-3.5 sm:px-5 md:px-6 lg:px-8 xl:px-10 2xl:px-12 py-9 sm:py-11">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-8 items-start">
           
           {/* Column 1: Temple Branding & Divine Presence (lg:col-span-4) */}
@@ -226,7 +226,7 @@ export function Footer() {
 
                 {/* Facebook */}
                 <a
-                  href={TEMPLE_CONFIG.FACEBOOK_URL}
+                  href="https://www.facebook.com/profile.php?id=61596476287591"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Facebook"
@@ -238,7 +238,7 @@ export function Footer() {
 
                 {/* Instagram */}
                 <a
-                  href={TEMPLE_CONFIG.INSTAGRAM_URL}
+                  href="https://www.instagram.com/sridurgavarahiammapisini/?hl=en"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Instagram"
@@ -281,7 +281,7 @@ export function Footer() {
 
       {/* Bottom Bar: Copyright & Admin Portal */}
       <div className="border-t border-gold/30 bg-black/40 py-4 px-4 sm:px-6 md:px-8 lg:px-10">
-        <div className="mx-auto flex max-w-7xl xl:max-w-[1360px] 2xl:max-w-[1520px] flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-[13px] text-primary-foreground/80">
+        <div className="mx-auto flex w-full max-w-[1920px] flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-[13px] text-primary-foreground/80 px-3.5 sm:px-5 md:px-6 lg:px-8 xl:px-10 2xl:px-12">
           <p className="text-center sm:text-left">
             © {new Date().getFullYear()} {t.templeName}. {t.rights}
           </p>

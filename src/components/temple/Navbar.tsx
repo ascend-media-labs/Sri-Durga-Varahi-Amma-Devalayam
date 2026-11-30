@@ -18,6 +18,7 @@ import { useNav, type NavSection } from "@/lib/navContext";
 
 export const navItems = [
   ["home", "home"],
+  ["about", "about"],
   ["history", "history"],
   ["puja", "puja"],
   ["gallery", "gallery"],
@@ -28,6 +29,7 @@ export const navItems = [
 
 const navIcons = {
   home: Home,
+  about: Sparkles,
   history: Landmark,
   puja: CalendarDays,
   gallery: Image,
@@ -126,7 +128,7 @@ export function Navbar() {
 
       {/* Main Sticky Navbar */}
       <header className="sticky top-0 z-50 w-full border-b-2 border-gold/60 bg-background/95 backdrop-blur-md shadow-xs">
-        <div className="mx-auto flex h-18 w-full max-w-7xl xl:max-w-[1360px] 2xl:max-w-[1520px] items-center justify-between gap-1 sm:gap-2 lg:gap-1 xl:gap-3 px-2.5 sm:px-4 md:px-5 lg:px-2.5 xl:px-6 2xl:px-8 py-2.5">
+        <div className="mx-auto flex h-18 w-full max-w-[1920px] items-center justify-between gap-1 sm:gap-2 lg:gap-2 xl:gap-4 px-3 sm:px-4 md:px-6 lg:px-6 xl:px-8 2xl:px-10 py-2.5">
         {/* Logo / Sacred Temple Branding (Vijayawada Devasthanam Style) */}
         <button
           type="button"
@@ -177,7 +179,7 @@ export function Navbar() {
                 }}
                 type="button"
                 onClick={() => setActiveTab(id as NavSection)}
-                className={`relative z-10 rounded-full px-2 py-1 text-xs lg:px-2 lg:py-1 lg:text-[11px] xl:px-3 xl:py-1.5 xl:text-xs 2xl:px-4 2xl:py-1.5 2xl:text-sm font-semibold transition-colors duration-200 whitespace-nowrap cursor-pointer active:scale-95 ${
+                className={`relative z-10 rounded-full px-2 py-1 text-xs lg:px-1.5 lg:py-1 lg:text-[10.5px] xl:px-2.5 xl:py-1.5 xl:text-xs 2xl:px-3.5 2xl:py-1.5 2xl:text-sm font-semibold transition-colors duration-200 whitespace-nowrap cursor-pointer active:scale-95 ${
                   isActive
                     ? "text-primary-foreground font-bold"
                     : "text-foreground/80 hover:text-primary"
