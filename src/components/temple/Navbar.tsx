@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { useLang } from "@/lib/i18n";
 import { useNav, type NavSection } from "@/lib/navContext";
+import templeLogo from "@/assets/temple-logo.jpg";
 
 export const navItems = [
   ["home", "home"],
@@ -135,8 +136,14 @@ export function Navbar() {
           onClick={() => setActiveTab("home")}
           className="group flex items-center gap-1.5 sm:gap-2 lg:gap-1.5 xl:gap-2.5 2xl:gap-3 shrink-0 transition-all duration-200 hover:scale-[1.01] active:scale-95 text-left cursor-pointer"
         >
-          <span className="grid h-9 w-9 sm:h-10 sm:w-10 lg:h-8.5 lg:w-8.5 xl:h-11 xl:w-11 2xl:h-12 2xl:w-12 place-items-center rounded-full bg-saffron font-display text-base sm:text-lg lg:text-base xl:text-xl 2xl:text-2xl text-primary-foreground shadow-temple ring-2 ring-gold/70 shrink-0 transition-all duration-300 group-hover:rotate-6 group-hover:shadow-[0_0_20px_rgba(234,179,8,0.4)]">
-            ॐ
+          <span className="relative grid h-9 w-9 sm:h-10 sm:w-10 lg:h-8.5 lg:w-8.5 xl:h-11 xl:w-11 2xl:h-12 2xl:w-12 place-items-center overflow-hidden rounded-full bg-saffron shadow-temple ring-2 ring-gold/80 shrink-0 transition-all duration-300 group-hover:scale-105 group-hover:ring-gold group-hover:shadow-[0_0_20px_rgba(234,179,8,0.5)]">
+            <img
+              src={templeLogo}
+              alt="Sri Durga Varahi Amma Temple Logo"
+              width={48}
+              height={48}
+              className="h-full w-full object-cover object-center select-none"
+            />
           </span>
           <div className="flex flex-col text-left min-w-0">
             <span className="font-serif text-[7.5px] sm:text-[9px] lg:text-[7.5px] xl:text-[9.5px] 2xl:text-[11px] font-bold tracking-[0.04em] xl:tracking-[0.14em] text-amber-700 dark:text-gold uppercase leading-tight truncate">

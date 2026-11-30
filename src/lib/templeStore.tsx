@@ -238,6 +238,46 @@ const defaultPujas: PujaEventItem[] = [
     active: true,
   },
   {
+    id: "puja-6",
+    name: "Pasupu - Kunkuma Puja",
+    nameTe: "పసుపు - కుంకుమ పూజ",
+    time: "Monthly Seva (ప్రతి నెలా)",
+    desc: "Auspicious sacred turmeric & vermilion seva performed every month seeking family harmony, health and prosperity.",
+    descTe: "మంగళప్రదమైన సౌభాగ్యం, ఆయురారోగ్యాలు, ఐశ్వర్య సిద్ధికై ప్రతి నెలా అమ్మవారికి నిర్వహించే పవిత్ర పసుపు - కుంకుమ పూజ.",
+    type: "puja",
+    active: true,
+  },
+  {
+    id: "puja-7",
+    name: "Masa Abhyangana Snanam",
+    nameTe: "మాస అభ్యంగన స్నానం",
+    time: "Monthly Seva (ప్రతి నెలా)",
+    desc: "Divine ceremonial holy bath (Abhyangana Snanam) performed every month for Sri Durga Varahi Ammavaru.",
+    descTe: "సమస్త గ్రహ దోష నివారణార్థం ప్రతి నెలా అమ్మవారికి శాస్త్రోక్తంగా నిర్వహించే పవిత్ర దివ్య అభ్యంగన స్నాన మహోత్సవం.",
+    type: "puja",
+    active: true,
+  },
+  {
+    id: "puja-8",
+    name: "Prathyangari Homam",
+    nameTe: "ప్రత్యంగిరి హోమం (Prathyangari Homam)",
+    time: "Every Amavasya & Pournami (అమావాస్య, పౌర్ణమి)",
+    desc: "Sacred Prathyangari Homam performed on every Amavasya and Pournami for supreme divine protection and removal of all evil forces.",
+    descTe: "ప్రతి అమావాస్య మరియు పౌర్ణమి పర్వదినాలలో సమస్త దుష్ట శక్తులు, శత్రు దోషాల నివారణ మరియు రక్షణార్థం నిర్వహించే పవిత్ర ప్రత్యంగిరి హోమం.",
+    type: "puja",
+    active: true,
+  },
+  {
+    id: "puja-9",
+    name: "Gho Pooja & Gho Danam Seva",
+    nameTe: "గోపూజ & గోదాన కైంకర్యం",
+    time: "Daily · నిత్య కైంకర్యం",
+    desc: "Devotees visit the temple Gho Shala to worship and touch Gho Mata before sanctum entry; Gho Danam is accepted.",
+    descTe: "ఆలయ గోశాలను దర్శించి, గోమాతను స్పర్శించిన పిమ్మటనే గర్భగుడి దర్శనం చేసుకోవాలి; గోదానాలు స్వీకరించబడును.",
+    type: "puja",
+    active: true,
+  },
+  {
     id: "event-1",
     name: "Sri Durga Varahi Navaratri Utsavalu",
     nameTe: "శ్రీ దుర్గా వారాహి అమ్మవారి నవరాత్రి వేడుకలు",
@@ -249,6 +289,17 @@ const defaultPujas: PujaEventItem[] = [
     bannerUrl: navaratriBanner,
     startDate: "2026-10-11",
     endDate: "2026-10-20",
+    active: true,
+  },
+  {
+    id: "event-2",
+    name: "Naga Panchami Vishesha Annadanam",
+    nameTe: "నాగపంచమి విశేష అన్నదానం",
+    time: "Naga Panchami Festival",
+    desc: "Grand Annadanam (Holy Prasadam Meals) organized for all visiting devotees on the sacred day of Naga Panchami.",
+    descTe: "పవిత్రమైన నాగపంచమి పర్వదినం రోజున భక్తులందరికీ అత్యంత ఘనంగా నిర్వహించే విశేష అన్నదాన మహోత్సవం.",
+    type: "event",
+    category: "Special Annadanam",
     active: true,
   },
 ];
@@ -311,9 +362,9 @@ const defaultAnnadanamInfo: AnnadanamInfo = {
   titleTe: "శ్రీ దుర్గా వారాహి నిత్య అన్నదాన పథకం",
   timing: "12:30 PM - 03:00 PM Daily",
   dailyCount: "1,500+ Devotees Served Daily",
-  desc: "At Sri Durga Varahi Amma Devalayam, Pisini, every devotee who visits is treated as a guest of Goddess Varahi and served hot sanctified meals.",
-  descTe: "పిసిని శ్రీ దుర్గా వారాహి అమ్మవారి ఆలయానికి విచ్చేసే ప్రతి భక్తునికి అమ్మవారి అనుగ్రహంతో కడుపునిండా పవిత్ర అన్నప్రసాదం అందజేయబడుతుంది.",
-  sponsorInfo: "Devotees can sponsor Annadanam on birthdays, anniversaries, and memorial days.",
+  desc: "At Sri Durga Varahi Amma Devalayam, Pisini, every devotee who visits is treated as a guest of Goddess Varahi and served hot sanctified meals. Special Annadanam is also conducted on Naga Panchami.",
+  descTe: "పిసిని శ్రీ దుర్గా వారాహి అమ్మవారి ఆలయానికి విచ్చేసే ప్రతి భక్తునికి అమ్మవారి అనుగ్రహంతో కడుపునిండా పవిత్ర అన్నప్రసాదం అందజేయబడుతుంది. పవిత్ర నాగపంచమి రోజున కూడా ఘనంగా అన్నదానం నిర్వహించబడుతుంది.",
+  sponsorInfo: "Devotees can sponsor Annadanam on birthdays, anniversaries, memorial days, and special festivals including Naga Panchami.",
 };
 
 interface TempleStoreContextType {
@@ -344,9 +395,9 @@ const TempleStoreContext = createContext<TempleStoreContextType | null>(null);
 
 const STORAGE_KEYS = {
   GALLERY: "varahi_temple_gallery_v1",
-  PUJAS: "varahi_temple_pujas_v1",
+  PUJAS: "varahi_temple_pujas_v3",
   PRASADAM: "varahi_temple_prasadam_v1",
-  ANNADANAM: "varahi_temple_annadanam_v1",
+  ANNADANAM: "varahi_temple_annadanam_v2",
 };
 
 export function TempleStoreProvider({ children }: { children: ReactNode }) {
@@ -364,7 +415,11 @@ export function TempleStoreProvider({ children }: { children: ReactNode }) {
     if (typeof window === "undefined") return defaultPujas;
     try {
       const saved = localStorage.getItem(STORAGE_KEYS.PUJAS);
-      return saved ? JSON.parse(saved) : defaultPujas;
+      if (!saved) return defaultPujas;
+      const parsed: PujaEventItem[] = JSON.parse(saved);
+      const existingIds = new Set(parsed.map((p) => p.id));
+      const missing = defaultPujas.filter((dp) => !existingIds.has(dp.id));
+      return missing.length > 0 ? [...parsed, ...missing] : parsed;
     } catch {
       return defaultPujas;
     }

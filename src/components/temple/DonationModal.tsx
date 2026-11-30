@@ -4,6 +4,7 @@ import { useLang } from "@/lib/i18n";
 import { useNav } from "@/lib/navContext";
 import { TEMPLE_CONFIG } from "@/lib/constants/templeConfig";
 import { WhatsAppIcon } from "./Footer";
+import templeLogo from "@/assets/temple-logo.jpg";
 
 // Authentic Brand SVGs
 export function PhonePeIcon({ className = "h-5 w-5" }: { className?: string }) {
@@ -114,8 +115,14 @@ export function DonationModal() {
 
         {/* Modal Header */}
         <div className="text-center relative">
-          <span className="grid h-12 w-12 mx-auto place-items-center rounded-full bg-saffron text-primary-foreground font-display text-xl shadow-temple ring-2 ring-gold/90">
-            ॐ
+          <span className="relative grid h-12 w-12 mx-auto place-items-center overflow-hidden rounded-full bg-saffron shadow-temple ring-2 ring-gold/90">
+            <img
+              src={templeLogo}
+              alt="Sri Durga Varahi Amma Temple Logo"
+              width={48}
+              height={48}
+              className="h-full w-full object-cover object-center select-none"
+            />
           </span>
           <p className="mt-2 font-serif text-[9px] sm:text-[10px] font-bold uppercase tracking-[0.16em] text-gold">
             {lang === "te" ? "పిసిని శ్రీ దుర్గా వారాహి దేవస్థానం" : "Sri Durga Varahi Amma Devalayam, Pisini"}

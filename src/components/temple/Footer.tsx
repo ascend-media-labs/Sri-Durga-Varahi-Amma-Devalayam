@@ -3,6 +3,7 @@ import { useLang } from "@/lib/i18n";
 import { useNav, type NavSection } from "@/lib/navContext";
 import { TEMPLE_CONFIG } from "@/lib/constants/templeConfig";
 import { navItems } from "./Navbar";
+import templeLogo from "@/assets/temple-logo.jpg";
 
 function FacebookIcon({ className = "h-5 w-5" }: { className?: string }) {
   return (
@@ -79,8 +80,14 @@ export function Footer() {
               onClick={() => setActiveTab("home")}
               className="group flex items-center gap-3 text-left cursor-pointer transition-transform duration-200 hover:scale-[1.01] active:scale-95"
             >
-              <span className="grid h-12 w-12 sm:h-14 sm:w-14 place-items-center rounded-full bg-saffron font-display text-2xl sm:text-3xl text-primary-foreground shadow-temple ring-2 ring-gold/80 shrink-0 transition-transform duration-300 group-hover:rotate-6 group-hover:shadow-[0_0_20px_rgba(234,179,8,0.4)]">
-                ॐ
+              <span className="relative grid h-12 w-12 sm:h-14 sm:w-14 place-items-center overflow-hidden rounded-full bg-saffron shadow-temple ring-2 ring-gold/90 shrink-0 transition-transform duration-300 group-hover:scale-105 group-hover:shadow-[0_0_20px_rgba(234,179,8,0.5)]">
+                <img
+                  src={templeLogo}
+                  alt="Sri Durga Varahi Amma Temple Logo"
+                  width={56}
+                  height={56}
+                  className="h-full w-full object-cover object-center select-none"
+                />
               </span>
               <div className="flex flex-col text-left">
                 <span className="font-serif text-[10px] sm:text-[11px] font-bold tracking-[0.16em] text-gold uppercase leading-tight">

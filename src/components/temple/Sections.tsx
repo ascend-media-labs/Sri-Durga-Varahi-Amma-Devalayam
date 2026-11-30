@@ -1,5 +1,5 @@
 import { useState, type ReactNode } from "react";
-import { CalendarDays, Clock, ExternalLink, Flower2, HeartHandshake, MapPin, MessageSquare, Phone, Play, Send, Sparkles, X } from "lucide-react";
+import { Building2, CalendarDays, Clock, ExternalLink, Flame, Flower2, Gift, HeartHandshake, MapPin, MessageSquare, Phone, Play, Send, Sparkles, UtensilsCrossed, X } from "lucide-react";
 import { useLang } from "@/lib/i18n";
 import { useNav } from "@/lib/navContext";
 import { useTempleStore } from "@/lib/templeStore";
@@ -373,24 +373,144 @@ export function History() {
                 </div>
               </div>
 
-              {/* Temple Timings */}
-              <div className="rounded-xl border border-gold/50 bg-card p-4 sm:p-5 shadow-xs">
-                <div className="flex items-center gap-2 mb-2.5">
-                  <Clock className="h-5 w-5 text-gold shrink-0" />
-                  <h4 className="font-display text-base sm:text-lg font-bold text-primary">
-                    {t.pisiniTemple.timingsHeading}
-                  </h4>
+              {/* Temple Timings & Homam */}
+              <div className="rounded-xl border border-gold/50 bg-card p-4 sm:p-5 shadow-xs flex flex-col justify-between">
+                <div>
+                  <div className="flex items-center gap-2 mb-2.5">
+                    <Clock className="h-5 w-5 text-gold shrink-0" />
+                    <h4 className="font-display text-base sm:text-lg font-bold text-primary">
+                      {t.pisiniTemple.timingsHeading}
+                    </h4>
+                  </div>
+                  <div className="space-y-2.5 text-xs sm:text-sm text-foreground/85 leading-relaxed">
+                    {t.pisiniTemple.timingsTexts.map((txt, idx) => (
+                      <p key={idx} className="flex items-start gap-2">
+                        <span className="text-gold font-bold mt-0.5">•</span>
+                        <span>{txt}</span>
+                      </p>
+                    ))}
+                  </div>
                 </div>
-                <div className="space-y-2.5 text-xs sm:text-sm text-foreground/85 leading-relaxed">
-                  {t.pisiniTemple.timingsTexts.map((txt, idx) => (
-                    <p key={idx} className="flex items-start gap-2">
-                      <span className="text-gold font-bold mt-0.5">•</span>
-                      <span>{txt}</span>
+
+                {/* Homam: Prathyangari Homam */}
+                <div className="mt-4 pt-3.5 border-t border-gold/40">
+                  <div className="rounded-xl border border-gold/60 bg-gradient-to-r from-gold/15 via-gold/10 to-saffron/10 p-3 sm:p-3.5 shadow-2xs">
+                    <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 mb-2">
+                      <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+                        <div className="grid h-6 w-6 sm:h-7 sm:w-7 place-items-center rounded-full bg-saffron text-primary-foreground shadow-xs shrink-0">
+                          <Flame className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
+                        </div>
+                        <span className="font-display text-xs sm:text-sm font-bold uppercase tracking-wider text-primary">
+                          {t.pisiniTemple.homamHeading}
+                        </span>
+                        <span className="text-gold font-bold">→</span>
+                        <span className="font-display text-xs sm:text-sm md:text-base font-extrabold text-foreground">
+                          {t.pisiniTemple.homamName}
+                        </span>
+                      </div>
+                      {t.pisiniTemple.homamOccasion && (
+                        <span className="inline-flex items-center gap-1 self-start sm:self-auto rounded-full bg-saffron/20 border border-saffron/40 px-2.5 py-0.5 text-[11px] sm:text-xs font-bold text-primary whitespace-nowrap">
+                          <span>🌕</span>
+                          <span>{t.pisiniTemple.homamOccasion}</span>
+                        </span>
+                      )}
+                    </div>
+                    <p className="text-xs sm:text-[13px] text-foreground/90 leading-relaxed pl-1 sm:pl-9">
+                      {t.pisiniTemple.homamDesc}
                     </p>
-                  ))}
+                    <div className="mt-2.5 flex flex-wrap gap-1.5 pl-1 sm:pl-9 text-[11px]">
+                      <span className="rounded-md bg-gold/20 border border-gold/40 px-2 py-0.5 font-bold text-primary">
+                        {lang === "te" ? "అమావాస్య విశేషం" : "Amavasya Special"}
+                      </span>
+                      <span className="rounded-md bg-gold/20 border border-gold/40 px-2 py-0.5 font-bold text-primary">
+                        {lang === "te" ? "పౌర్ణమి విశేషం" : "Pournami Special"}
+                      </span>
+                      <span className="rounded-md bg-gold/15 px-2 py-0.5 font-semibold text-foreground/85">
+                        {lang === "te" ? "శత్రు & దృష్టి దోష నివారణ" : "Evil Eye & Dosha Removal"}
+                      </span>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
+
+            {/* Sacred Temple Traditions & Development Sevas */}
+            {t.pisiniTemple.traditionsList && (
+              <div className="mb-7 sm:mb-9">
+                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 mb-3.5">
+                  <div className="flex items-center gap-2">
+                    <Sparkles className="h-5 w-5 text-gold shrink-0" />
+                    <h4 className="font-display text-base sm:text-lg md:text-xl font-bold text-primary">
+                      {t.pisiniTemple.traditionsHeading}
+                    </h4>
+                  </div>
+                  <span className="text-xs text-muted-foreground font-serif">
+                    {t.pisiniTemple.traditionsSubtitle}
+                  </span>
+                </div>
+
+                <div className="grid gap-3 sm:gap-4 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+                  {t.pisiniTemple.traditionsList.map((item, idx) => {
+                    const icons = [
+                      <Flame key="0" className="h-4.5 w-4.5 text-primary" />,
+                      <Flower2 key="1" className="h-4.5 w-4.5 text-primary" />,
+                      <HeartHandshake key="2" className="h-4.5 w-4.5 text-primary" />,
+                      <UtensilsCrossed key="3" className="h-4.5 w-4.5 text-primary" />,
+                      <Building2 key="4" className="h-4.5 w-4.5 text-primary" />,
+                    ];
+                    return (
+                      <div
+                        key={idx}
+                        className={`rounded-xl border border-gold/50 bg-card p-4 shadow-xs hover:border-gold hover:shadow-md transition-all duration-300 flex flex-col justify-between ${
+                          idx === 4 ? "md:col-span-2 lg:col-span-2 bg-gradient-to-br from-gold/15 via-card to-saffron/10 border-gold/70" : ""
+                        }`}
+                      >
+                        <div>
+                          <div className="flex items-center justify-between gap-2 mb-2">
+                            <span className="inline-flex items-center gap-1.5 text-xs font-bold text-primary">
+                              <span className="grid h-7 w-7 place-items-center rounded-full bg-gold/20 shrink-0">
+                                {icons[idx % icons.length]}
+                              </span>
+                              <span>{item.tag}</span>
+                            </span>
+                            <span className="rounded-full bg-primary/10 border border-primary/30 px-2 py-0.5 text-[10.5px] font-bold text-primary whitespace-nowrap">
+                              {item.badge}
+                            </span>
+                          </div>
+                          <h5 className="font-display text-sm sm:text-[15px] font-bold text-foreground mb-1.5">
+                            {item.title}
+                          </h5>
+                          <p className="text-xs text-muted-foreground leading-relaxed text-justify">
+                            {item.desc}
+                          </p>
+                        </div>
+                        {idx === 4 && (
+                          <div className="mt-3 pt-2.5 border-t border-gold/30 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs">
+                            <div className="flex flex-wrap gap-1.5 text-[11px]">
+                              <span className="rounded-md bg-gold/25 font-bold text-primary px-2 py-0.5">
+                                {lang === "te" ? "ధ్వజస్తంభం నిర్మాణం" : "Dwaja Sthambham"}
+                              </span>
+                              <span className="rounded-md bg-gold/25 font-bold text-primary px-2 py-0.5">
+                                {lang === "te" ? "కల్యాణ కట్ట నిర్మాణం" : "Kalyana Katta"}
+                              </span>
+                              <span className="rounded-md bg-gold/20 font-semibold text-foreground/85 px-2 py-0.5">
+                                {lang === "te" ? "వస్త్ర విరాళాలు & నగదు" : "Vastrams & Cash"}
+                              </span>
+                            </div>
+                            <a
+                              href="#contact"
+                              className="self-start sm:self-auto inline-flex items-center gap-1 rounded-full bg-primary text-primary-foreground px-3 py-1 text-xs font-semibold hover:opacity-95 transition-opacity"
+                            >
+                              <span>{lang === "te" ? "విరాళాల వివరాలు" : "Donate / Inquire"}</span>
+                            </a>
+                          </div>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+            )}
 
             {/* Devotees' Prayers & Sacred Invocations */}
             <div className="rounded-xl border-2 border-gold/70 bg-gradient-to-r from-gold/15 via-gold/10 to-gold/15 p-4 sm:p-6 text-center shadow-xs">
@@ -422,6 +542,7 @@ export function Pujas() {
   const { t, lang } = useLang();
   const { pujas } = useTempleStore();
   const ev = t.navaratriEvent;
+  const ms = t.monthlySevas;
   const regularPujas = pujas.filter((p) => p.type === "puja" && p.active);
 
   return (
@@ -559,6 +680,117 @@ export function Pujas() {
             </div>
           </div>
         </div>
+
+        {/* Dedicated Monthly Sacred Sevas Highlight Card */}
+        {ms && (
+          <div className="mb-5 sm:mb-6 overflow-hidden rounded-2xl border-2 border-gold/70 bg-gradient-to-br from-gold/15 via-background to-gold/10 p-4 sm:p-5 md:p-6 shadow-temple transition-all">
+            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5 border-b border-gold/40 pb-3 mb-4">
+              <div>
+                <div className="flex items-center gap-2 mb-1">
+                  <span className="inline-flex items-center gap-1 rounded-full bg-saffron px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-primary-foreground shadow-xs">
+                    <Sparkles className="h-3 w-3" />
+                    {ms.badge}
+                  </span>
+                  <span className="text-xs font-semibold uppercase tracking-wider text-gold">
+                    {lang === "te" ? "పిసిని శ్రీ దుర్గా వారాహి క్షేత్రం" : "Pisini Sri Durga Varahi Kshetram"}
+                  </span>
+                </div>
+                <h3 className="font-display text-lg sm:text-xl md:text-2xl font-bold text-primary">
+                  {ms.title}
+                </h3>
+                <p className="text-xs sm:text-sm text-foreground/80 mt-0.5">
+                  {ms.subtitle}
+                </p>
+              </div>
+            </div>
+
+            {/* 2 Ritual Highlights */}
+            <div className="grid gap-3.5 sm:gap-4 grid-cols-1 md:grid-cols-2">
+              {/* Pasupu Kunkuma Card */}
+              <div className="rounded-xl border border-gold/60 bg-card/90 p-4 shadow-xs hover:border-gold transition-colors">
+                <div className="flex items-center justify-between gap-2 mb-2">
+                  <span className="inline-flex items-center gap-1.5 font-display text-base font-bold text-primary">
+                    <Flower2 className="h-4 w-4 text-gold shrink-0" />
+                    <span>{ms.pasupuTitle}</span>
+                  </span>
+                  <span className="rounded-full bg-primary/10 border border-primary/30 px-2.5 py-0.5 text-[11px] font-bold text-primary whitespace-nowrap">
+                    {ms.pasupuFreq}
+                  </span>
+                </div>
+                <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
+                  {ms.pasupuDesc}
+                </p>
+                <div className="mt-3 flex flex-wrap gap-1.5 text-[11px]">
+                  <span className="rounded-md bg-gold/15 px-2 py-0.5 font-semibold text-primary">
+                    {lang === "te" ? "సౌభాగ్యం" : "Auspiciousness"}
+                  </span>
+                  <span className="rounded-md bg-gold/15 px-2 py-0.5 font-semibold text-primary">
+                    {lang === "te" ? "కుటుంబ క్షేమం" : "Family Well-being"}
+                  </span>
+                  <span className="rounded-md bg-gold/15 px-2 py-0.5 font-semibold text-primary">
+                    {lang === "te" ? "ఐశ్వర్య సిద్ధి" : "Prosperity"}
+                  </span>
+                </div>
+              </div>
+
+              {/* Abhyangana Snanam Card */}
+              <div className="rounded-xl border border-gold/60 bg-card/90 p-4 shadow-xs hover:border-gold transition-colors">
+                <div className="flex items-center justify-between gap-2 mb-2">
+                  <span className="inline-flex items-center gap-1.5 font-display text-base font-bold text-primary">
+                    <Sparkles className="h-4 w-4 text-gold shrink-0" />
+                    <span>{ms.abhyanganaTitle}</span>
+                  </span>
+                  <span className="rounded-full bg-primary/10 border border-primary/30 px-2.5 py-0.5 text-[11px] font-bold text-primary whitespace-nowrap">
+                    {ms.abhyanganaFreq}
+                  </span>
+                </div>
+                <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
+                  {ms.abhyanganaDesc}
+                </p>
+                <div className="mt-3 flex flex-wrap gap-1.5 text-[11px]">
+                  <span className="rounded-md bg-gold/15 px-2 py-0.5 font-semibold text-primary">
+                    {lang === "te" ? "సర్వ దోష నివారణ" : "Dosha Nivarana"}
+                  </span>
+                  <span className="rounded-md bg-gold/15 px-2 py-0.5 font-semibold text-primary">
+                    {lang === "te" ? "గ్రహ శాంతి" : "Planetary Peace"}
+                  </span>
+                  <span className="rounded-md bg-gold/15 px-2 py-0.5 font-semibold text-primary">
+                    {lang === "te" ? "దివ్య రక్షణ" : "Divine Protection"}
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            {/* Bottom Contact / Inquiries Strip */}
+            <div className="mt-4 pt-3 border-t border-gold/30 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs">
+              <span className="text-foreground/80 font-medium">
+                {ms.callToParticipate}
+              </span>
+              <div className="flex flex-wrap items-center gap-2">
+                <a
+                  href={`tel:${TEMPLE_CONFIG.WHATSAPP_NUMBER}`}
+                  className="inline-flex items-center gap-1.5 rounded-full bg-primary/10 hover:bg-primary/20 text-primary border border-primary/30 px-3 py-1 font-bold transition-colors"
+                >
+                  <Phone className="h-3 w-3 text-gold" />
+                  <span>89194 18447</span>
+                </a>
+                <a
+                  href={`tel:${TEMPLE_CONFIG.PHONE_SECONDARY.replace(/[^0-9]/g, "").slice(-10)}`}
+                  className="inline-flex items-center gap-1.5 rounded-full bg-primary/10 hover:bg-primary/20 text-primary border border-primary/30 px-3 py-1 font-bold transition-colors"
+                >
+                  <Phone className="h-3 w-3 text-gold" />
+                  <span>96427 49187</span>
+                </a>
+                <a
+                  href="#contact"
+                  className="inline-flex items-center gap-1 rounded-full bg-primary text-primary-foreground px-3 py-1 font-semibold hover:opacity-95 transition-opacity"
+                >
+                  <span>{lang === "te" ? "వివరాల కోసం సంప్రదించండి" : "Inquire Now"}</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        )}
 
         {/* Regular Daily & Monthly Sevas Header */}
         <div className="mb-3.5 flex items-center justify-between">

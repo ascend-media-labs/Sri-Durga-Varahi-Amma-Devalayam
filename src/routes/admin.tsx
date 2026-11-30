@@ -30,6 +30,7 @@ import {
 import { useTempleStore, type GalleryItem, type PujaEventItem, type PrasadamItem } from "@/lib/templeStore";
 import { useLang, type Lang } from "@/lib/i18n";
 import { TEMPLE_CONFIG } from "@/lib/constants/templeConfig";
+import templeLogo from "@/assets/temple-logo.jpg";
 
 export const Route = createFileRoute("/admin")({
   head: () => ({
@@ -621,8 +622,14 @@ function AdminPage() {
         {/* Login Box */}
         <div className="max-w-md w-full mx-auto my-auto bg-card text-foreground rounded-2xl border-2 border-gold shadow-2xl p-6 sm:p-8 backdrop-blur-md">
           <div className="text-center">
-            <span className="grid h-16 w-16 mx-auto place-items-center rounded-full bg-saffron text-primary-foreground font-display text-3xl shadow-temple ring-4 ring-gold/70">
-              ॐ
+            <span className="relative grid h-16 w-16 mx-auto place-items-center overflow-hidden rounded-full bg-saffron shadow-temple ring-4 ring-gold/80">
+              <img
+                src={templeLogo}
+                alt="Sri Durga Varahi Amma Logo"
+                width={64}
+                height={64}
+                className="h-full w-full object-cover object-center select-none"
+              />
             </span>
             <p className="mt-4 font-serif text-xs font-bold uppercase tracking-[0.18em] text-primary">
               {tAdmin.templeTitle}
@@ -752,8 +759,14 @@ function AdminPage() {
         <div className="w-full max-w-[1920px] mx-auto px-3 sm:px-4 md:px-6 lg:px-8 xl:px-10 2xl:px-12 h-16 flex items-center justify-between gap-2 sm:gap-4">
           {/* Logo & Portal Identity */}
           <div className="flex items-center gap-2.5 sm:gap-3 shrink-0 min-w-0">
-            <span className="grid h-9 w-9 sm:h-10 sm:w-10 place-items-center rounded-full bg-saffron text-primary-foreground font-display text-lg sm:text-xl shadow-temple ring-2 ring-gold/70 shrink-0">
-              ॐ
+            <span className="relative grid h-9 w-9 sm:h-10 sm:w-10 place-items-center overflow-hidden rounded-full bg-saffron shadow-temple ring-2 ring-gold/80 shrink-0">
+              <img
+                src={templeLogo}
+                alt="Sri Durga Varahi Amma Logo"
+                width={40}
+                height={40}
+                className="h-full w-full object-cover object-center select-none"
+              />
             </span>
             <div className="min-w-0">
               <div className="flex items-center gap-2">
