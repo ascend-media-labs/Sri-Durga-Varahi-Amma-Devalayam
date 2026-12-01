@@ -259,11 +259,21 @@ const defaultPujas: PujaEventItem[] = [
   },
   {
     id: "puja-8",
+    name: "Ganapati Maha Chandi Homam",
+    nameTe: "గణపతి మహా చండీ హోమం (Ganapati Maha Chandi Homam)",
+    time: "Every Pournami (ప్రతి పౌర్ణమి)",
+    desc: "Sacred Ganapati Maha Chandi Homam performed on every Pournami for obstacle removal, divine blessings, health, and universal prosperity.",
+    descTe: "ప్రతి పౌర్ణమి పర్వదినాన విఘ్న నివారణ, సకల ఐశ్వర్య సిద్ధి మరియు అమ్మవారి కృపాకటాక్షాల కొరకు నిర్వహించే పవిత్ర గణపతి మహా చండీ హోమం.",
+    type: "puja",
+    active: true,
+  },
+  {
+    id: "puja-10",
     name: "Prathyangari Homam",
     nameTe: "ప్రత్యంగిరి హోమం (Prathyangari Homam)",
-    time: "Every Amavasya & Pournami (అమావాస్య, పౌర్ణమి)",
-    desc: "Sacred Prathyangari Homam performed on every Amavasya and Pournami for supreme divine protection and removal of all evil forces.",
-    descTe: "ప్రతి అమావాస్య మరియు పౌర్ణమి పర్వదినాలలో సమస్త దుష్ట శక్తులు, శత్రు దోషాల నివారణ మరియు రక్షణార్థం నిర్వహించే పవిత్ర ప్రత్యంగిరి హోమం.",
+    time: "Every Amavasya (ప్రతి అమావాస్య)",
+    desc: "Sacred Prathyangari Homam performed on every Amavasya for supreme divine protection and removal of all evil forces and planetary doshas.",
+    descTe: "ప్రతి అమావాస్య పర్వదినాన సమస్త దుష్ట శక్తులు, శత్రు దోషాల నివారణ మరియు అపార రక్షణార్థం నిర్వహించే పవిత్ర ప్రత్యంగిరి హోమం.",
     type: "puja",
     active: true,
   },
@@ -395,7 +405,7 @@ const TempleStoreContext = createContext<TempleStoreContextType | null>(null);
 
 const STORAGE_KEYS = {
   GALLERY: "varahi_temple_gallery_v1",
-  PUJAS: "varahi_temple_pujas_v3",
+  PUJAS: "varahi_temple_pujas_v4",
   PRASADAM: "varahi_temple_prasadam_v1",
   ANNADANAM: "varahi_temple_annadanam_v2",
 };

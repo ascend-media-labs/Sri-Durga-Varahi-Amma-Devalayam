@@ -392,10 +392,10 @@ export function History() {
                   </div>
                 </div>
 
-                {/* Homam: Prathyangari Homam */}
+                {/* Homam Schedule: Pournami & Amavasya */}
                 <div className="mt-4 pt-3.5 border-t border-gold/40">
-                  <div className="rounded-xl border border-gold/60 bg-gradient-to-r from-gold/15 via-gold/10 to-saffron/10 p-3 sm:p-3.5 shadow-2xs">
-                    <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 mb-2">
+                  <div className="rounded-xl border border-gold/60 bg-gradient-to-r from-gold/15 via-gold/10 to-saffron/10 p-3 sm:p-3.5 shadow-2xs space-y-2.5">
+                    <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5">
                       <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
                         <div className="grid h-6 w-6 sm:h-7 sm:w-7 place-items-center rounded-full bg-saffron text-primary-foreground shadow-xs shrink-0">
                           <Flame className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
@@ -404,31 +404,43 @@ export function History() {
                           {t.pisiniTemple.homamHeading}
                         </span>
                         <span className="text-gold font-bold">→</span>
-                        <span className="font-display text-xs sm:text-sm md:text-base font-extrabold text-foreground">
+                        <span className="font-display text-xs sm:text-sm font-extrabold text-foreground">
                           {t.pisiniTemple.homamName}
                         </span>
                       </div>
                       {t.pisiniTemple.homamOccasion && (
                         <span className="inline-flex items-center gap-1 self-start sm:self-auto rounded-full bg-saffron/20 border border-saffron/40 px-2.5 py-0.5 text-[11px] sm:text-xs font-bold text-primary whitespace-nowrap">
-                          <span>🌕</span>
+                          <span>🔥</span>
                           <span>{t.pisiniTemple.homamOccasion}</span>
                         </span>
                       )}
                     </div>
+
+                    {/* Clear Split Cards for Pournami vs Amavasya */}
+                    <div className="grid gap-2 sm:grid-cols-2 pl-0 sm:pl-9">
+                      <div className="rounded-lg border border-gold/50 bg-card/80 px-2.5 py-2 text-xs">
+                        <div className="font-bold text-primary flex items-center gap-1">
+                          <span>🌕</span>
+                          <span>{lang === "te" ? "పౌర్ణమి" : "Pournami"}</span>
+                        </div>
+                        <p className="font-display font-bold text-foreground mt-0.5">
+                          {lang === "te" ? "గణపతి మహా చండీ హోమం" : "Ganapati Maha Chandi Homam"}
+                        </p>
+                      </div>
+                      <div className="rounded-lg border border-gold/50 bg-card/80 px-2.5 py-2 text-xs">
+                        <div className="font-bold text-primary flex items-center gap-1">
+                          <span>🌑</span>
+                          <span>{lang === "te" ? "అమావాస్య" : "Amavasya"}</span>
+                        </div>
+                        <p className="font-display font-bold text-foreground mt-0.5">
+                          {lang === "te" ? "ప్రత్యంగిరి హోమం" : "Prathyangari Homam"}
+                        </p>
+                      </div>
+                    </div>
+
                     <p className="text-xs sm:text-[13px] text-foreground/90 leading-relaxed pl-1 sm:pl-9">
                       {t.pisiniTemple.homamDesc}
                     </p>
-                    <div className="mt-2.5 flex flex-wrap gap-1.5 pl-1 sm:pl-9 text-[11px]">
-                      <span className="rounded-md bg-gold/20 border border-gold/40 px-2 py-0.5 font-bold text-primary">
-                        {lang === "te" ? "అమావాస్య విశేషం" : "Amavasya Special"}
-                      </span>
-                      <span className="rounded-md bg-gold/20 border border-gold/40 px-2 py-0.5 font-bold text-primary">
-                        {lang === "te" ? "పౌర్ణమి విశేషం" : "Pournami Special"}
-                      </span>
-                      <span className="rounded-md bg-gold/15 px-2 py-0.5 font-semibold text-foreground/85">
-                        {lang === "te" ? "శత్రు & దృష్టి దోష నివారణ" : "Evil Eye & Dosha Removal"}
-                      </span>
-                    </div>
                   </div>
                 </div>
               </div>
@@ -485,24 +497,43 @@ export function History() {
                           </p>
                         </div>
                         {idx === 4 && (
-                          <div className="mt-3 pt-2.5 border-t border-gold/30 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs">
-                            <div className="flex flex-wrap gap-1.5 text-[11px]">
-                              <span className="rounded-md bg-gold/25 font-bold text-primary px-2 py-0.5">
-                                {lang === "te" ? "ధ్వజస్తంభం నిర్మాణం" : "Dwaja Sthambham"}
+                          <div className="mt-3.5 pt-3 border-t border-gold/30 space-y-2.5 text-xs">
+                            <div className="flex flex-wrap items-center gap-1.5 text-[11px]">
+                              <span className="font-semibold text-foreground/80 mr-0.5">
+                                {lang === "te" ? "అభివృద్ధి పనులు:" : "Developing:"}
                               </span>
-                              <span className="rounded-md bg-gold/25 font-bold text-primary px-2 py-0.5">
-                                {lang === "te" ? "కల్యాణ కట్ట నిర్మాణం" : "Kalyana Katta"}
+                              <span className="rounded-md bg-gold/25 border border-gold/40 font-bold text-primary px-2 py-0.5">
+                                {lang === "te" ? "ధ్వజస్తంభం" : "Dwaja Sthambam"}
                               </span>
-                              <span className="rounded-md bg-gold/20 font-semibold text-foreground/85 px-2 py-0.5">
-                                {lang === "te" ? "వస్త్ర విరాళాలు & నగదు" : "Vastrams & Cash"}
+                              <span className="rounded-md bg-gold/25 border border-gold/40 font-bold text-primary px-2 py-0.5">
+                                {lang === "te" ? "కల్యాణ కట్ట" : "Kalyana Katta"}
+                              </span>
+                              <span className="rounded-md bg-gold/25 border border-gold/40 font-bold text-primary px-2 py-0.5">
+                                {lang === "te" ? "ఉత్సవ మూర్తి" : "Utsava Murthi"}
+                              </span>
+                              <span className="rounded-md bg-gold/25 border border-gold/40 font-bold text-primary px-2 py-0.5">
+                                {lang === "te" ? "నవగ్రహ మండపం" : "Navagraha Mandapam"}
                               </span>
                             </div>
-                            <a
-                              href="#contact"
-                              className="self-start sm:self-auto inline-flex items-center gap-1 rounded-full bg-primary text-primary-foreground px-3 py-1 text-xs font-semibold hover:opacity-95 transition-opacity"
-                            >
-                              <span>{lang === "te" ? "విరాళాల వివరాలు" : "Donate / Inquire"}</span>
-                            </a>
+                            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                              <div className="flex flex-wrap items-center gap-1.5 text-[11px]">
+                                <span className="font-semibold text-foreground/80 mr-0.5">
+                                  {lang === "te" ? "విరాళ విధానం:" : "Offerings:"}
+                                </span>
+                                <span className="rounded-md bg-saffron/15 border border-saffron/30 font-semibold text-primary px-2 py-0.5">
+                                  {lang === "te" ? "వస్తు రూపం (వస్త్రాలు)" : "Vasthu Roopam (Clothes)"}
+                                </span>
+                                <span className="rounded-md bg-saffron/15 border border-saffron/30 font-semibold text-primary px-2 py-0.5">
+                                  {lang === "te" ? "ధన రూపం (డబ్బు)" : "Dhana Roopam (Money)"}
+                                </span>
+                              </div>
+                              <a
+                                href="#contact"
+                                className="self-start sm:self-auto shrink-0 whitespace-nowrap inline-flex items-center gap-1 rounded-full bg-primary text-primary-foreground px-3.5 py-1.5 text-xs font-semibold hover:opacity-95 transition-opacity shadow-xs"
+                              >
+                                <span>{lang === "te" ? "విరాళాల వివరాలు" : "Donate / Inquire"}</span>
+                              </a>
+                            </div>
                           </div>
                         )}
                       </div>
